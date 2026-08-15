@@ -6,7 +6,7 @@ export function debounce<T>(
   callback: (...args: T[]) => unknown,
   delay: number,
 ): (...args: T[]) => unknown {
-  let timeout: number;
+  let timeout: ReturnType<typeof setTimeout>;
   return (...args) => {
     clearTimeout(timeout);
     timeout = setTimeout(() => callback(...args), delay);
