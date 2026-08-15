@@ -84,6 +84,24 @@
           </div>
         </div>
 
+        <div id="reader-search-bar-holder">
+          <div id="reader-search-bar">
+            <input
+              id="reader-search-input"
+              type="search"
+              aria-label="Search JSON paths and values"
+              autocomplete="off"
+              placeholder="Search paths and values"
+            />
+            <span id="reader-search-status" role="status" aria-live="polite"
+              >Type to search</span
+            >
+            <button id="reader-search-clear" disabled>Clear</button>
+          </div>
+        </div>
+
+        <div id="json-search-results" hidden></div>
+
         <div id="json-reader">
           <div class="json-reader-tree">
             <div>

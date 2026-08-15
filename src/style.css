@@ -156,9 +156,78 @@ p {
   width: 70px;
 }
 
+/* search bar */
+#reader-search-bar-holder {
+  align-items: center;
+  display: flex;
+  min-height: 40px;
+}
+
+#reader-search-bar {
+  align-items: center;
+  box-shadow: 0 2px 5px #888;
+  display: flex;
+  flex: 1;
+  min-height: 30px;
+  margin: 0 10px;
+}
+
+#reader-search-input {
+  color: #455a64;
+  flex: 1;
+  font-family: "Roboto Mono", monospace;
+  font-size: 0.9em;
+  min-width: 100px;
+  padding: 7px 10px;
+}
+
+#reader-search-status {
+  color: #607d8b;
+  font-size: 0.8em;
+  padding: 0 8px;
+  white-space: nowrap;
+}
+
+#reader-search-clear {
+  align-self: stretch;
+  background-color: white;
+  border-left: 1px solid #ccc;
+  padding: 0 12px;
+}
+
+#json-search-results {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+}
+
+.json-search-result {
+  background-color: white;
+  border-bottom: 1px solid #ddd;
+  color: #0277bd;
+  display: block;
+  padding: 10px 14px;
+  text-align: left;
+  width: 100%;
+}
+
+.json-search-result-path {
+  display: block;
+  font-family: "Roboto Mono", monospace;
+  overflow-wrap: anywhere;
+}
+
+.json-search-result-value {
+  color: #455a64;
+  display: block;
+  margin-top: 5px;
+  overflow-wrap: anywhere;
+}
+
 /* the JSON reader itself */
 #json-reader {
-  height: 100%;
+  flex: 1;
+  min-height: 0;
   overflow: auto;
   width: 100%;
 }

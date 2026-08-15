@@ -11,7 +11,8 @@
     "build": "pnpm lint && tsc && vite build",
     "dev": "vite",
     "lint": "prettier --check src index.html && eslint",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "test": "tsc -p tsconfig.test.json && node .test-dist/tests/search-index.test.js"
   },
   "devDependencies": {
     "@eslint/js": "8.57.0",

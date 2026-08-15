@@ -12,6 +12,7 @@ import { initPathDisplay, initCopyButton } from "./path-bar";
 import { initVersion2Overlay } from "./overlay";
 import { initBigBoxes } from "./big-boxes";
 import { setUpLocalStorage } from "./storage";
+import { initSearch } from "./search";
 
 document.addEventListener("DOMContentLoaded", () => {
   const reader = new Reader(appState);
@@ -21,6 +22,7 @@ document.addEventListener("DOMContentLoaded", () => {
   initEditor(appState);
   initPathDisplay(appState);
   initCopyButton(appState);
+  initSearch(reader, appState);
   initDarkMode(appState);
   initSampleButton(appState);
   initBeautifyButton(appState);
